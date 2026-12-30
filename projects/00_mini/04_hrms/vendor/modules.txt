@@ -1,10 +1,9 @@
 # github.com/Rhymond/go-money v1.0.10
 ## explicit; go 1.13
 github.com/Rhymond/go-money
-# github.com/andybalholm/brotli v1.2.1
+# github.com/andybalholm/brotli v1.2.7
 ## explicit; go 1.22
 github.com/andybalholm/brotli
-github.com/andybalholm/brotli/flate
 github.com/andybalholm/brotli/matchfinder
 # github.com/gofiber/fiber/v3 v3.3.0
 ## explicit; go 1.25.0
